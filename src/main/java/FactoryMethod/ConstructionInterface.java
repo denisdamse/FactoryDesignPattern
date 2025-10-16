@@ -1,4 +1,5 @@
 package FactoryMethod;
-public interface ConstructionInterface{
+
+public interface ConstructionInterface {
   void build();
 }
